@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            /* background-color:rgb(222, 219, 219); */
+
+
+        }
+
+        .continer {
+            height: 100vh;
+            width: 100%;
+            background-color: rgb(222, 219, 219);
+            position: fixed;
+        }
+
+        .forms {
+            height: 370px;
+            width: 350px;
+            background-color: white;
+            margin-top: 150px;
+            margin-left: 585px;
+            border-radius: 10px;
+            /* padding-left: 30px; */
+            font-size: 20px;
+
+        }
+
+        h1 {
+            text-align: center;
+            padding-top: 25px;
+            font-size: 35px;
+        }
+
+        input {
+            height: 32px;
+            width: 90%;
+            border-radius: 5px;
+            border: 1px solid rgb(207, 195, 195);
+            margin: 15px;
+
+
+        }
+
+        .all {
+            height: 400px;
+            width: 300px;
+            /* background-color: black; */
+            margin-left: 25px;
+
+        }
+
+        label {
+            padding-left: 16px;
+        }
+
+        .btn {
+            height: 40px;
+            width: 90%;
+            margin-left: 15px;
+            margin-top: 5px;
+            font-size: 17px;
+            background-color: #007bff;
+            color: white;
+            border-radius: 5px;
+            border: 1px solid #007bff;
+        }
+
+        p {
+            padding-left: 30px;
+            padding-top: 15px;
+            font-size: 16px;
+        }
+
+        .login {
+            background-color: white;
+            border: 1px solid white;
+            color: blue;
+            font-size: 17px;
+        }
+
+        .fa-solid {
+            position: absolute;
+            right: 650px;
+            top: 54.5%;
+            transform: translateY(-50%);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="continer">
+        <form class="forms">
+            <h1> User Login</h1>
+            <br><br>
+            <div class="all">
+                <label for="fullname">Email</label><br>
+                <input type="text" id="fullname" placeholder="Email" name="fullname">
+                <br>
+                <label for="password">password</label><br>
+                <input type="password" id="password" placeholder="Enter Password">
+                <i class="fa-solid fa-eye-slash" id="eyeicon" style="cursor:pointer;"></i>
+
+                <!-- icon password ko hide on visible kren ke liye use -->
+                <!-- style="position: absolute; right: 650px; top: 54.5%; transform: translateY(-50%); cursor: pointer;"></i> -->
+                <button class="btn">Sing Up</button>
+            </div>
+        </form>
+    </div>
+    <script>
+        const password = document.getElementById("password");
+        const eyeicon = document.getElementById("eyeicon");
+
+        eyeicon.addEventListener("click", () => {
+            if (password.type === "password") {
+                password.type = "text"; // Show password
+                eyeicon.classList.remove("fa-eye-slash");
+                eyeicon.classList.add("fa-eye");
+            } else {
+                password.type = "password"; // Hide password
+                eyeicon.classList.remove("fa-eye");
+                eyeicon.classList.add("fa-eye-slash");
+            }
+        });
+    </script>
+</body>
+</html>

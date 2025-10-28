@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecomarace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .baner {
+            display: flex;
+            height: 90vh;
+            width: 100%;
+            background-color: black;
+            /* position: fixed; */
+        }
+
+        .first {
+            height: 100%;
+            width: 50%;
+            background-color: rgb(225, 225, 234);
+
+
+
+        }
+
+        .pro {
+            margin-left: 200px;
+            margin-top: 30%;
+            /* background-color: beige; */
+            font-size: 30px;
+            font-weight: 500;
+        }
+
+        h1 {
+            margin-left: 160px;
+        }
+
+        .shopnow {
+            height: 50px;
+            width: 120px;
+            font-size: 20px;
+            font-weight: 400;
+            color: white;
+            background-color: goldenrod;
+            margin-left: 170px;
+            border-radius: 10px;
+        }
+
+        .seocnd {
+            height: 100%;
+            width: 50%;
+            background-color: rgb(225, 225, 234);
+
+        }
+
+        .imgg {
+            height: 83vh;
+            background-size: cover;
+            margin-left: 70px;
+        }
+
+
+
+        .nab {
+            height: 50px;
+            width: 100%;
+            /* background-color: white; */
+            margin-top: 10px;
+        }
+        .Login {
+            font-weight: 500;
+            font-size: 25px;
+            margin-left: 430px;
+            margin-top: 10px;
+            border-radius: 20px;
+            padding: 5px;
+            color: white;
+            background: blue;
+            text-decoration: none;
+        }
+        .singup {
+            font-weight: 500;
+            font-size: 25px;
+            margin-top: 10px;
+            margin-left: 5px;
+            border-radius: 20px;
+            padding: 5px;
+            color: white;
+            background: blue;
+            text-decoration: none;
+        }
+        .search {
+            height: 50px;
+            width: 100%;
+            /* background: white; */
+            margin-top: 10px;
+        }
+        .fa-solid {
+            font-size: 30px;
+            margin-left: 10px;
+            margin-top: 5px;
+        }
+        .navdiv {
+            display: flex;
+            height: 45px;
+            width: 50%;
+            box-sizing: border-box;
+            background: white;
+            border-radius: 20px;
+            border: 2px solid black;
+            margin-left: 300px;
+        }
+        input {
+            display: flex;
+            height: 35px;
+            width: 85%;
+            margin-top: 3px;
+            margin-left: 5px;
+            font-size: 25px;
+            border: none;
+            outline: none;
+        }
+        .prodects {
+            height: 200vh;
+            width: 100%;
+            /* background-color: rgb(241, 241, 243); */
+            justify-items: center;
+            font-size: 40px;
+            padding-top: 60px;
+            font-weight: 700;
+        }
+        .itmes {
+            height: 200vh;
+            width: 100%;
+            /* background: black; */
+            /* background-color: rgb(225, 225, 234); */
+            background-color: white;
+            /* margin-top: 20px; */
+            display: flex;
+            position: relative;
+            flex-wrap: wrap;
+        }
+
+        .allproducts {
+            height: 250px;
+            width: 250px;
+            /* background-color: white; */
+            background-color: rgb(225, 225, 234);
+            margin: 27px;
+            position: relative;
+            border-radius: 20px;
+        }
+
+        .addtocart {
+            height: 50px;
+            width: 140px;
+            font-size: 18px;
+            margin-left: 53px;
+            border-radius: 10px;
+            border: 2px solid rgba(239, 141, 28, 0.836);
+            ;
+            color: white;
+            font-weight: 600;
+            background-color: rgba(239, 141, 28, 0.836);
+        }
+
+        .list {
+            height: 190px;
+            width: 100%;
+            /* background-color:white; */
+            background-color: rgb(225, 225, 234);
+            position: relative;
+            border-radius: 20px;
+
+        }
+
+        .allimg {
+            /* height: 50px; */
+            height: 180px;
+            width: 90%;
+            margin-top: 5px;
+            margin-left: 10px;
+            position: relative;
+            display: flex;
+        }
+
+        .allimg:hover {
+            transform: scale(1.1);
+            transition: transform 0.2s ease;
+        }
+
+        .price {
+            height: 60px;
+            width: 100%;
+            /* background-color: black; */
+        }
+
+        p {
+            font-size: 20px;
+            color: black;
+            margin-left: 40px;
+            font-weight: 200;
+            padding-top: 10px;
+
+        }
+
+        b {
+
+            margin-left: 30px;
+            font-weight: 800;
+        }
+
+        .suport {
+            height: 40vh;
+            width: 100%;
+            background-color: white;
+            /* display: flex; */
+
+
+
+
+
+        }
+
+        h4 {
+            margin-top: 70px;
+            font-size: 50px;
+            color: white;
+            margin-left: 40%;
+
+        }
+
+        .help {
+            height: 220px;
+            width: 90%;
+            background-color: white;
+            margin-top: 10px;
+            margin-left: 80px;
+            position: absolute;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .helpsection {
+            height: 200px;
+            width: 20%;
+            background-color: white;
+            margin-top: 5px;
+        }
+
+        .fas {
+            font-size: 50px;
+            margin-left: 100px;
+            margin-top: 20px;
+        }
+
+        .fas:hover {
+            transform: scale(1.1);
+            transition: transform 0.2s ease;
+            color: goldenrod;
+        }
+
+        .fed {
+            font-size: 26px;
+            font-weight: 800;
+            margin-left: 60px;
+            margin-top: 10px;
+        }
+
+        .discription {
+            font-size: 20px;
+            margin-left: 50px;
+        }
+
+        .review {
+            height: 220px;
+            width: 100%;
+            background-color: white;
+        }
+
+        .review h1 {
+            font-size: 45px;
+            text-align: center;
+            margin-right: 100px;
+        }
+
+        .fa-star {
+            color: gold;
+        }
+
+        .fa-star:hover {
+            transform: scale(1.5);
+            transition: transform 0.2s ease;
+        }
+
+        .i {
+            height: 60px;
+            width: 250px;
+            /* background-color: black; */
+            margin-left: 670px;
+            margin-top: 10px;
+        }
+
+        .owner {
+            font-size: 20px;
+            text-align: center;
+            margin-left: 65px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="baner">
+        <div class="first">
+            <nav class="search">
+                <div class="navdiv">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="search...." class="input">
+                </div>
+            </nav>
+            <div class="pro">
+                <h1>Online Shoping <br> Made Easy</h1><br><br>
+                <button class="shopnow">Shop now</button>
+            </div>
+        </div>
+        <div class="seocnd">
+            <nav class="nab">
+                <!-- <button class="Login">Login</button>
+                <button class="singup" id="singupBtn">singup</a></button> -->
+
+                <a href="login" class="Login">Login</a>
+                <a href="singup" class="singup" id="singupBtn">SingUp</a>
+
+            </nav>
+            <img src="prodeucts/img3.png" class="imgg">
+        </div>
+    </div>
+    <div class="prodects">
+        <h2>Populer Products</h2>
+        <div class="itmes">
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/21.png">
+                </div>
+                <div class="price">
+                    <p>Noice SmartWatch <br><b>Price ₹1,200</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/1.png">
+                </div>
+                <div class="price">
+                    <p>FastTruck Watch <br><b>Price ₹2,300</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/2.png">
+                </div>
+                <div class="price">
+                    <p>Man Jeens Shirts <br><b>Price ₹700*</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/3.png">
+                </div>
+                <div class="price">
+                    <p>JBL Best Speakers<br><b>Price ₹12,200</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/4.png">
+                </div>
+                <div class="price">
+                    <p>Bluethothe HearBods <br><b>Price ₹1200</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/19.png">
+                </div>
+                <div class="price">
+                    <p>Jordan New Shose<br><b>Price ₹6,600</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/6.png">
+                </div>
+                <div class="price">
+                    <p>Snaker New Shose<br><b>Price ₹2,200</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/7.png">
+                </div>
+                <div class="price">
+                    <p>Jordhan New Shose<br><b>Price ₹7,000</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/8.png">
+                </div>
+                <div class="price">
+                    <p>Slipers For Girls<br><b>Price ₹460*</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/9.png">
+                </div>
+                <div class="price">
+                    <p>i Phone 17 Pro Max<br><b>Price ₹1200</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/10.png">
+                </div>
+                <div class="price">
+                    <p>Nike NEW Shose<br><b>Price ₹1,200</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/11.png">
+                </div>
+                <div class="price">
+                    <p>Slipers For Girls<br><b>Price ₹500*</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/12.png">
+                </div>
+                <div class="price">
+                    <p>i Phone 15 Pro Max<br><b>Price ₹1,04,900</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/13.png">
+                </div>
+                <div class="price">
+                    <p>i Phone 16 Pro Max<br><b>Price ₹1,02,500</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/14.png">
+                </div>
+                <div class="price">
+                    <p>JBL Boosted Speakers<br><b>Price ₹2,500</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/15.png">
+                </div>
+                <div class="price">
+                    <p>Shirts For Man<br><b>Price ₹800*</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/16.png">
+                </div>
+                <div class="price">
+                    <p>New Refrigerator<br><b>Price ₹16,000</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/20.png">
+                </div>
+                <div class="price">
+                    <p>Shirt and Paint For Girls<br><b>Price ₹1,600</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/17.png">
+                </div>
+                <div class="price">
+                    <p>New Curb SmartTv<br><b>Price ₹19,000</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+            <div class="allproducts">
+                <div class="list">
+                    <img class="allimg" src="prodeucts/18.png">
+                </div>
+                <div class="price">
+                    <p>Jordhan New Shose<br><b>Price ₹3,500</b></p>
+                </div>
+                <button class="addtocart">Add to Cart</button>
+            </div>
+        </div>
+
+    </div>
+    <div class="suport">
+        <h4> Why Choose Us</h4>
+        <div class="help">
+            <div class="helpsection">
+                <i class="fas fa-rocket"></i><br>
+                <h2 class="fed">Fast Delevery</h2>
+                <p class="discription">Easy shipping advice</p>
+            </div>
+            <div class="helpsection">
+                <i class="fas fa-shield-alt"></i>
+                <h2 class="fed">Best Quality</h2>
+                <p class="discription">Easy shipping advice</p>
+            </div>
+            <div class="helpsection">
+                <i class="fas fa-headset"></i>
+                <h2 class="fed">24/7 Support</h2>
+                <p class="discription">Easy shipping advice</p>
+            </div>
+        </div>
+
+    </div>
+    <div class="review">
+        <h1>Coustomer Reviews</h1>
+        <div class="i">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="owner">"Great service and amazing products! rightly recommind.'"<br><br>Ujjawal Barman</p>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

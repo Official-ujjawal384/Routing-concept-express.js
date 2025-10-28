@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sing Up</title>
+    <!-- <link rel="stylesheet" href="profile.css"> -->
+    <style>
+* {
+    padding: 0;
+    margin: 0;
+    /* background-color:rgb(222, 219, 219); */
+
+
+}
+
+.continer {
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(222, 219, 219);
+    position: fixed;
+}
+
+.forms {
+    height: 570px;
+    width: 350px;
+    background-color: white;
+    margin-top: 100px;
+    margin-left:  585px;
+    border-radius: 10px;
+    /* padding-left: 30px; */
+    font-size: 20px;
+
+}
+
+h1 {
+    text-align: center;
+    padding-top: 25px;
+    font-size: 35px;
+}
+
+input {
+    height: 32px;
+    width: 90%;
+    border-radius: 5px;
+    border: 1px solid rgb(207, 195, 195);
+    margin: 15px;
+
+
+}
+
+.all {
+    height: 400px;
+    width: 300px;
+    /* background-color: black; */
+    margin-left: 25px;
+
+}
+
+label {
+    padding-left: 16px;
+}
+
+.btn {
+    height: 40px;
+    width: 90%;
+    margin-left: 15px;
+    margin-top: 5px;
+    font-size: 17px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid #007bff;
+}
+p{
+    padding-left: 30px;
+    padding-top: 15px;
+    font-size: 16px;
+}
+.login{
+   background-color: white;
+   border: 1px solid white;
+   color: blue;
+   font-size: 17px;
+}
+    </style>
+</head>
+
+<body>
+    <div class="continer">
+        <form class="forms">
+            <h1>Profile</h1>
+            <br><br>
+            <div class="all">
+                <label for="fullname">Name</label><br>
+                <input type="text" id="fullname" placeholder="Name" name="fullname">
+                <br>
+                <label for="email">Email</label><br>
+                <input type="text" id="email" placeholder="Email" name="email">
+                <br>
+                <label for="address">Address</label><br>
+                <input type="text" id="Address" placeholder="Address" name="password">
+                <br>
+                <label for="PhonNumber">Phone Number</label><br>
+                <input type="text" id="Phone Number" placeholder="Phone Number" name="password">
+                <br>
+                <button class="btn">Save</button>
+            
+            </div>
+         
+        </form>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.baner {
+    display: flex;
+    height: 90vh;
+    width: 100%;
+    background-color: black;
+    /* position: fixed; */
+}
+
+.first {
+    height: 100%;
+    width: 50%;
+    background-color: rgb(225, 225, 234);
+
+
+
+}
+
+.pro {
+    margin-left: 200px;
+    margin-top: 30%;
+    /* background-color: beige; */
+    font-size: 30px;
+    font-weight: 500;
+}
+
+h1 {
+    margin-left: 160px;
+}
+
+.shopnow {
+    height: 50px;
+    width: 120px;
+    font-size: 20px;
+    font-weight: 400;
+    color: white;
+    background-color: goldenrod;
+    margin-left: 170px;
+    border-radius: 10px;
+}
+
+.seocnd {
+    height: 100%;
+    width: 50%;
+    background-color: rgb(225, 225, 234);
+
+}
+
+.imgg {
+    height: 83vh;
+    background-size: cover;
+    margin-left: 70px;
+}
+
+
+
+.nab {
+
+    height: 50px;
+    width: 100%;
+    /* background-color: white; */
+
+}
+
+.Login {
+
+    font-weight: 500;
+    font-size: 25px;
+    margin-left: 430px;
+    margin-top: 10px;
+    border-radius: 20px;
+    padding: 5px;
+    color: white;
+    background: blue;
+
+
+}
+
+.singup {
+    font-weight: 500;
+    font-size: 25px;
+    margin-top: 10px;
+    margin-left: 5px;
+    border-radius: 20px;
+    padding: 5px;
+    color: white;
+    background: blue;
+}
+
+.search {
+    height: 50px;
+    width: 100%;
+    /* background: white; */
+    margin-top: 10px;
+}
+
+.fa-solid {
+    font-size: 30px;
+    margin-left: 10px;
+    margin-top: 5px;
+
+
+}
+
+.navdiv {
+    display: flex;
+    height: 45px;
+    width: 50%;
+    box-sizing: border-box;
+    background: white;
+    border-radius: 20px;
+    border: 2px solid black;
+    margin-left: 300px;
+
+
+}
+
+input {
+    display: flex;
+    height: 35px;
+    width: 85%;
+    margin-top: 3px;
+    margin-left: 5px;
+    font-size: 25px;
+    border: none;
+    outline: none;
+}
+
+.prodects {
+
+    height: 200vh;
+    width: 100%;
+    /* background-color: rgb(241, 241, 243); */
+    justify-items: center;
+    font-size: 40px;
+    padding-top: 60px;
+    font-weight: 700;
+
+}
+
+.itmes {
+    height: 200vh;
+    width: 100%;
+    /* background: black; */
+    /* background-color: rgb(225, 225, 234); */
+    background-color: white;
+    /* margin-top: 20px; */
+    display: flex;
+    position: relative;
+    flex-wrap: wrap;
+
+
+}
+
+.allproducts {
+    height: 250px;
+    width: 250px;
+    /* background-color: white; */
+    background-color: rgb(225, 225, 234);
+    margin: 27px;
+    position: relative;
+    border-radius: 20px;
+}
+
+.addtocart {
+    height: 50px;
+    width: 140px;
+    font-size: 18px;
+    margin-left: 53px;
+    border-radius: 10px;
+    border: 2px solid rgba(239, 141, 28, 0.836);;
+    color: white;
+    font-weight: 600;
+    background-color: rgba(239, 141, 28, 0.836);
+}
+
+.list {
+    height: 190px;
+    width: 100%;
+    /* background-color:white; */
+    background-color: rgb(225, 225, 234);
+    position: relative;
+    border-radius: 20px;
+
+}
+
+.allimg {
+    /* height: 50px; */
+    height: 180px;
+    width: 90%;
+    margin-top: 5px;
+    margin-left: 10px;
+    position: relative;
+    display: flex;
+}
+
+.allimg:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s ease;
+}
+
+.price {
+    height: 60px;
+    width: 100%;
+    /* background-color: black; */
+}
+
+p {
+    font-size: 20px;
+    color: black;
+    margin-left: 40px;
+    font-weight: 200;
+    padding-top: 10px;
+
+}
+
+b {
+
+    margin-left: 30px;
+    font-weight: 800;
+}
+
+.suport {
+    height: 40vh;
+    width: 100%;
+    background-color: white;
+    /* display: flex; */
+   
+ 
+    
+ 
+    
+}
+h4{
+    margin-top: 70px;
+   font-size: 50px;
+    color: white;
+    margin-left: 40%;
+   
+}
+.help{
+   height: 220px;
+   width: 90%;
+   background-color: white;
+   margin-top: 10px;
+   margin-left: 80px;
+   position: absolute; 
+   display: flex; 
+   justify-content: space-around;
+}
+.helpsection{
+    height: 200px;
+    width: 20%;
+    background-color:white;
+    margin-top: 5px;
+}
+.fas{
+    font-size: 50px;
+   margin-left: 100px;
+   margin-top: 20px;    
+}
+.fas:hover{
+   transform: scale(1.1);
+    transition: transform 0.2s ease;
+    color: goldenrod;
+}
+.fed{
+    font-size: 26px;
+    font-weight: 800;
+    margin-left: 60px;
+    margin-top: 10px;
+}
+.discription{
+    font-size: 20px;
+    margin-left: 50px;
+}
+.review{
+    height: 220px;
+    width: 100%;
+    background-color: white;
+}
+.review h1{
+    font-size: 45px;
+   text-align: center;
+   margin-right: 100px;
+}
+.fa-star{
+    color: gold;
+}
+.fa-star:hover{
+     transform: scale(1.5);
+    transition: transform 0.2s ease;
+}
+.i{
+    height: 60px;
+    width: 250px;
+    /* background-color: black; */
+    margin-left: 670px;
+    margin-top: 10px;
+}
+.owner{
+    font-size: 20px;
+    text-align: center;
+    margin-left: 65px;
+}
